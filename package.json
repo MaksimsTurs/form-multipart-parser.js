@@ -1,0 +1,23 @@
+{
+  "name": "@maksims/form-multipart-parser.js",
+  "version": "1.0.0",
+  "license": "ISC",
+  "author": "MaksimsTurs",
+  "type": "module",
+  "description": "Simple parser form data.",
+  "main": "./src/form-multipart-parser.js",
+  "types": "./types/form-multipart-parser.d.ts",
+  "bugs": {
+    "url": "https://github.com/MaksimsTurs/form-multipart-parser.js/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MaksimsTurs/form-multipart-parser.js.git"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0"
+  },
+  "dependencies": {
+    "undici-types": "^7.18.2"
+  }
+}
